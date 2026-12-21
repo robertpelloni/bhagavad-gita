@@ -46,7 +46,7 @@ Public-domain English translations:
 Not public domain: Barbara Stoler Miller (1986), Eknath
 Easwaran (1985), Juan Mascaró (1962).
 
-**THE RULING ROBERT OWES — translation base.** Recommendation:
+**THE RULING — DECIDED Dec 20, 2026 (record in §7) — translation base.** Recommendation:
 **Telang (1882)** for §2 quotation fidelity — the reduction
 quotes prose; Arnold's verse is filed as the reception's
 beloved, quotable in the trivia layer where fame is the datum.
@@ -92,3 +92,23 @@ beloved, quotable in the trivia layer where fame is the datum.
 ## 6. The grouping this book lives in — Shruti and smriti — the Gita's tension
 
 The Hindu grouping principle is shruti (heard/revealed: the Vedas and Upanishads) over smriti (remembered: the epics). The Gita stands inside a smriti text and is read with shruti-like weight — the grouping tension this project's dossier files. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **Translation base — DECIDED: Telang (1882)** for §2
+  quotation; Arnold's *Song Celestial* (1885) is filed as the
+  reception's beloved, quotable in the trivia layer.
+- **Placement — DECIDED: standalone project.** The
+  Mahabharata run cross-references this treatment and does not
+  duplicate it.
+- Still open (not decided): whether the frame dialogue
+  (Dhritarashtra/Sanjaya) rides with chapter 1 (recommended)
+  or takes its own unit.

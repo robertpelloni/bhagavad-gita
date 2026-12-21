@@ -32,7 +32,7 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Translation base — Telang (1882) recommended for §2; Arnold (1885) filed as the beloved
-- Standalone-vs-inside-the-epic policy — standalone recommended, Mahabharata cross-references
+- Base: **Telang (1882)** for §2; Arnold (1885) filed as the beloved
+- Placement: **standalone**; the Mahabharata run cross-references, never duplicates
