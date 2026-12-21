@@ -88,3 +88,7 @@ beloved, quotable in the trivia layer where fame is the datum.
 - Whether the frame dialogue (Dhritarashtra/Sanjaya) gets its
   own unit or rides with chapter 1 (recommendation: rides —
   it is the Gita's own §1, not an appendix).
+
+## 6. The grouping this book lives in — Shruti and smriti — the Gita's tension
+
+The Hindu grouping principle is shruti (heard/revealed: the Vedas and Upanishads) over smriti (remembered: the epics). The Gita stands inside a smriti text and is read with shruti-like weight — the grouping tension this project's dossier files. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
